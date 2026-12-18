@@ -1,0 +1,8 @@
+id,issuer,leaf_ocsp,leaf_crl,aia,cdp,ocsp_fault,crl_fault,staple,must_staple,delay
+KN0,intA,good,good,none,none,none,ok,none,0,0
+KL0,intA,good,good,ok,none,none,ok,none,0,0
+KL1,intA,good,good,ok,none,none,ok,none,0,1
+KL2,intA,good,good,ok,none,none,ok,none,0,3
+KL3,intA,good,good,ok,none,none,ok,none,0,6
+KT0,intA,good,good,hole,none,none,ok,none,0,0
+KS1,intA,good,good,ok,none,none,ok,good,0,0

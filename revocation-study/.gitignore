@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+ca/
+pki/
+staples/
+www/
+nginx/
+hosts/
+hosts-client.txt
+shots/
+*.pcap
+*.key
+revprof-*
+public-profile-*/

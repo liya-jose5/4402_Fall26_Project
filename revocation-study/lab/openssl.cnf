@@ -1,0 +1,56 @@
+[ ca ]
+default_ca = CA_default
+
+[ CA_default ]
+dir              = $ENV::CA_DIR
+database         = $dir/index.txt
+serial           = $dir/serial
+crlnumber        = $dir/crlnumber
+new_certs_dir    = $dir/newcerts
+certificate      = $dir/ca.crt
+private_key      = $dir/ca.key
+default_md       = sha256
+default_days     = 90
+default_crl_days = 7
+policy           = policy_any
+unique_subject   = no
+copy_extensions  = copy
+
+[ policy_any ]
+commonName = supplied
+
+[ req ]
+distinguished_name = dn
+prompt = no
+
+[ dn ]
+CN = placeholder
+
+[ v3_root ]
+basicConstraints     = critical,CA:TRUE
+keyUsage             = critical,keyCertSign,cRLSign
+subjectKeyIdentifier = hash
+nameConstraints      = critical,permitted;DNS:revtest.test
+
+[ v3_int ]
+basicConstraints       = critical,CA:TRUE,pathlen:0
+keyUsage               = critical,keyCertSign,cRLSign
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid
+authorityInfoAccess    = OCSP;URI:http://ocsp.revtest.test:8080/ocsp/root
+crlDistributionPoints  = URI:http://crl.revtest.test:8081/ok/root.crl?c=root
+
+[ v3_intB ]
+basicConstraints       = critical,CA:TRUE,pathlen:0
+keyUsage               = critical,keyCertSign,cRLSign
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid
+authorityInfoAccess    = OCSP;URI:http://ocsp.revtest.test:8080/ocsp/rootB
+crlDistributionPoints  = URI:http://crl.revtest.test:8081/ok/root.crl?c=rootB
+
+[ v3_leaf ]
+basicConstraints       = critical,CA:FALSE
+keyUsage               = critical,digitalSignature
+extendedKeyUsage       = serverAuth
+subjectKeyIdentifier   = hash
+authorityKeyIdentifier = keyid

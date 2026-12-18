@@ -1,0 +1,4 @@
+selenium>=4.20
+pandas>=2.0
+cryptography>=43
+matplotlib>=3.8

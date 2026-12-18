@@ -1,0 +1,5 @@
+# public.txt: one URL per line
+https://revoked.badssl.com/
+https://expired.badssl.com/
+https://example.com/
+# add: valid and revoked test pages from two or three public CAs (and EV examples)

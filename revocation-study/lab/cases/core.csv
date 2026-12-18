@@ -1,0 +1,17 @@
+id,issuer,leaf_ocsp,leaf_crl,aia,cdp,ocsp_fault,crl_fault,staple,must_staple,delay
+KA0,intA,revoked,revoked,ok,none,none,ok,none,0,0
+KA1,intA,revoked,revoked,ok,none,none,ok,revoked,0,0
+KA2,intA,revoked,revoked,ok,none,none,ok,revoked,1,0
+KA3,intA,revoked,revoked,ok,none,none,ok,none,1,0
+KB0,intA,revoked,revoked,down,none,none,ok,none,0,0
+KB1,intA,revoked,revoked,down,none,none,ok,revoked,0,0
+KB2,intA,revoked,revoked,down,none,none,ok,revoked,1,0
+KB3,intA,revoked,revoked,down,none,none,ok,none,1,0
+KC0,intA,revoked,revoked,none,none,none,ok,none,0,0
+KC1,intA,revoked,revoked,none,none,none,ok,revoked,0,0
+KC2,intA,revoked,revoked,none,none,none,ok,revoked,1,0
+KC3,intA,revoked,revoked,none,none,none,ok,none,1,0
+KG0,intA,good,good,ok,none,none,ok,none,0,0
+KG1,intA,good,good,ok,none,none,ok,good,0,0
+KG2,intA,good,good,ok,none,none,ok,good,1,0
+KG3,intA,good,good,ok,none,none,ok,none,1,0
