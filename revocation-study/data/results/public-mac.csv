@@ -1,0 +1,6 @@
+chrome,159.0.8154.108,macOS-15.6.1-arm64-arm-64bit,https://revoked.badssl.com/,1797653436.034604,exception,ERR_CONNECTION_RESET,4.92
+chrome,159.0.8154.108,macOS-15.6.1-arm64-arm-64bit,https://expired.badssl.com/,1797653440.9593651,error_page,ERR_CERT_AUTHORITY_INVALID,3.01
+chrome,159.0.8154.108,macOS-15.6.1-arm64-arm-64bit,https://example.com/,1797653443.970453,loaded,Example Domain,0.36
+firefox,162.0.1,macOS-15.6.1-arm64-arm-64bit,https://revoked.badssl.com/,1797653453.0088398,loaded,revoked.badssl.com,12.63
+firefox,162.0.1,macOS-15.6.1-arm64-arm-64bit,https://expired.badssl.com/,1797653465.635477,loaded,expired.badssl.com,0.57
+firefox,162.0.1,macOS-15.6.1-arm64-arm-64bit,https://example.com/,1797653466.2031062,loaded,Example Domain,0.26
