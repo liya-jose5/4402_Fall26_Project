@@ -43,7 +43,7 @@ def main(browser, run):
     run : str
         Run identifier (use c1 or c2, which are reserved for this test).
     """
-    host = 'ka0-' + run + '.revtest.test'
+    host = 'ka0-mac01.revtest.test'
     path = '%s/results/cache-%s.csv' % (B, socket.gethostname())
     try:
         with open(path, 'a', newline='') as handle:
