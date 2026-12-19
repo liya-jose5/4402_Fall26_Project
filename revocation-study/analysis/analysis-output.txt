@@ -1,0 +1,102 @@
+
+Core matrix: chrome 130.0.6723.116 linux
+col                   0                   1                   2                   3
+row                                                                                
+A    ALLOWED (no fetch)    BLOCKED: revoked    BLOCKED: revoked  ALLOWED (no fetch)
+B    ALLOWED (no fetch)    BLOCKED: revoked    BLOCKED: revoked  ALLOWED (no fetch)
+C    ALLOWED (no fetch)    BLOCKED: revoked    BLOCKED: revoked  ALLOWED (no fetch)
+G    ALLOWED (no fetch)  ALLOWED (no fetch)  ALLOWED (no fetch)  ALLOWED (no fetch)
+
+Core matrix: chrome 159.0.8154.112 Linux-6.11.2-amd64-x86_64-with-glibc2.40
+col                   0                   1                   2                   3
+row                                                                                
+A    ALLOWED (no fetch)    BLOCKED: revoked    BLOCKED: revoked  ALLOWED (no fetch)
+B    ALLOWED (no fetch)    BLOCKED: revoked    BLOCKED: revoked  ALLOWED (no fetch)
+C    ALLOWED (no fetch)    BLOCKED: revoked    BLOCKED: revoked  ALLOWED (no fetch)
+G    ALLOWED (no fetch)  ALLOWED (no fetch)  ALLOWED (no fetch)  ALLOWED (no fetch)
+
+Core matrix: firefox 128.4.0 linux
+col                                               0                                               1                                               2                                               3
+row                                                                                                                                                                                                
+A    BLOCKED: certificate error (code not captured)  BLOCKED: certificate error (code not captured)  BLOCKED: certificate error (code not captured)  BLOCKED: certificate error (code not captured)
+B                                ALLOWED (no fetch)  BLOCKED: certificate error (code not captured)  BLOCKED: certificate error (code not captured)  BLOCKED: certificate error (code not captured)
+C                                ALLOWED (no fetch)  BLOCKED: certificate error (code not captured)  BLOCKED: certificate error (code not captured)  BLOCKED: certificate error (code not captured)
+G                                 ALLOWED (fetched)                              ALLOWED (no fetch)                              ALLOWED (no fetch)  BLOCKED: certificate error (code not captured)
+
+Core matrix: firefox 162.0.1 Linux-6.11.2-amd64-x86_64-with-glibc2.40
+col                                                  0                                                  1                                                  2                                                  3
+row                                                                                                                                                                                                            
+A    BLOCKED: Message:  Stacktrace: RemoteError@chrome  BLOCKED: Message:  Stacktrace: RemoteError@chrome  BLOCKED: Message:  Stacktrace: RemoteError@chrome  BLOCKED: Message:  Stacktrace: RemoteError@chrome
+B                                   ALLOWED (no fetch)  BLOCKED: Message:  Stacktrace: RemoteError@chrome  BLOCKED: Message:  Stacktrace: RemoteError@chrome     BLOCKED: certificate error (code not captured)
+C                                   ALLOWED (no fetch)  BLOCKED: Message:  Stacktrace: RemoteError@chrome  BLOCKED: Message:  Stacktrace: RemoteError@chrome     BLOCKED: certificate error (code not captured)
+G                                    ALLOWED (fetched)                                 ALLOWED (no fetch)                                 ALLOWED (no fetch)     BLOCKED: certificate error (code not captured)
+
+Extended cases: chrome 159.0.8154.112 Linux-6.11.2-amd64-x86_64-with-glibc2.40
+case
+O03    ALLOWED (no fetch)
+O10    ALLOWED (no fetch)
+O11    ALLOWED (no fetch)
+O12    ALLOWED (no fetch)
+O13    ALLOWED (no fetch)
+O14    ALLOWED (no fetch)
+O15    ALLOWED (no fetch)
+O16    ALLOWED (no fetch)
+R01    ALLOWED (no fetch)
+R02    ALLOWED (no fetch)
+R03    ALLOWED (no fetch)
+R04    ALLOWED (no fetch)
+R05    ALLOWED (no fetch)
+R06    ALLOWED (no fetch)
+R07    ALLOWED (no fetch)
+R08    ALLOWED (no fetch)
+R09    ALLOWED (no fetch)
+U01    ALLOWED (no fetch)
+U02    ALLOWED (no fetch)
+
+Extended cases: firefox 162.0.1 Linux-6.11.2-amd64-x86_64-with-glibc2.40
+case
+O03       BLOCKED: certificate error (code not captured)
+O10                                    ALLOWED (fetched)
+O11                                    ALLOWED (fetched)
+O12                                    ALLOWED (fetched)
+O13    BLOCKED: Message:  Stacktrace: RemoteError@chrome
+O14                                    ALLOWED (fetched)
+O15                                    ALLOWED (fetched)
+O16    BLOCKED: Message:  Stacktrace: RemoteError@chrome
+R01                                   ALLOWED (no fetch)
+R02                                   ALLOWED (no fetch)
+R03                                   ALLOWED (no fetch)
+R04                                   ALLOWED (no fetch)
+R05                                   ALLOWED (no fetch)
+R06                                   ALLOWED (no fetch)
+R07                                   ALLOWED (no fetch)
+R08                                   ALLOWED (no fetch)
+R09                                   ALLOWED (no fetch)
+U01                                   ALLOWED (no fetch)
+U02                                   ALLOWED (no fetch)
+
+Median cold timings (seconds, TLS handshake in ms)
+                             seconds  tls_ms
+browser version        case                 
+chrome  130.0.6723.116 KG0      0.23     NaN
+                       KG1      0.21     NaN
+        159.0.8154.112 KG0      0.20    15.3
+                       KG1      0.23    10.0
+                       KL0      0.19    28.7
+                       KL1      0.21    15.4
+                       KL2      0.30    12.1
+                       KL3      0.18    10.5
+                       KN0      0.39    13.1
+                       KS1      0.25     8.5
+                       KT0      0.17    12.9
+firefox 128.4.0        KG0      0.17     NaN
+                       KG1      0.15     NaN
+        162.0.1        KG0      0.21    41.0
+                       KG1      0.20    14.0
+                       KL0      0.24    43.0
+                       KL1      1.35  1061.0
+                       KL2      2.14  2025.0
+                       KL3      2.14  2017.0
+                       KN0      0.21    14.0
+                       KS1      0.21    13.0
+                       KT0      2.14  2020.0

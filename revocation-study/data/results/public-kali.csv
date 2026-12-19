@@ -1,0 +1,6 @@
+chrome,159.0.8154.112,Linux-6.11.2-amd64-x86_64-with-glibc2.40,https://revoked.badssl.com/,1797647736.531234,loaded,revoked.badssl.com,0.62
+chrome,159.0.8154.112,Linux-6.11.2-amd64-x86_64-with-glibc2.40,https://expired.badssl.com/,1797647737.1538928,error_page,ERR_CERT_AUTHORITY_INVALID,0.54
+chrome,159.0.8154.112,Linux-6.11.2-amd64-x86_64-with-glibc2.40,https://example.com/,1797647737.6949909,loaded,Example Domain,0.18
+firefox,128.4.0,Linux-6.11.2-amd64-x86_64-with-glibc2.40,https://revoked.badssl.com/,1797647742.095887,loaded,revoked.badssl.com,1.94
+firefox,128.4.0,Linux-6.11.2-amd64-x86_64-with-glibc2.40,https://expired.badssl.com/,1797647744.0344503,loaded,expired.badssl.com,1.61
+firefox,128.4.0,Linux-6.11.2-amd64-x86_64-with-glibc2.40,https://example.com/,1797647745.6422677,loaded,Example Domain,0.24

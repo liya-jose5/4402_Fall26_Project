@@ -1,0 +1,668 @@
+nohup: ignoring input
+{"t": 1796616206.2631094, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616206.2840123, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616206.2987516, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616206.3128407, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616206.3276446, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616206.3423817, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616206.356225, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616206.3699553, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796616379.4078548, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.7482035, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.8393214, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.8637698, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.8836355, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.9048386, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.9214349, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.9390304, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655234.9559634, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.4371471, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.4583666, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.4752834, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.4926305, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.5116863, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.5290885, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.5474072, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796655976.5659091, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.375181, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.4019928, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.4249017, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.4489658, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.4721756, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.4947913, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.517152, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656107.5394266, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.282698, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.3019316, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.318881, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.3367968, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.3541512, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.3708544, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.3889039, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656494.4056485, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656524.0291934, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796656539.972624, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796656547.91412, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796656555.8720622, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796656711.9694648, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656711.9894521, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656712.0091665, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656712.026349, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656712.0418842, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656712.0582945, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656712.074021, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656712.0902007, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796656719.669094, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796656731.6664617, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796656767.9971497, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796656779.7923067, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796657120.677998, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657120.6987703, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657120.719289, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657120.7392468, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657120.7550313, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657120.7703278, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657120.7851098, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657120.8004045, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1796657143.7546182, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796657151.7475796, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796657163.7527769, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+{"t": 1796657175.4740257, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"}
+nohup: ignoring input
+{"t": 1797644533.8183029, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.8595638, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.8745182, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.888682, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.9025905, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.9162705, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.930143, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.943984, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.9578786, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.9721768, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644533.9885988, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.0026376, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.0182924, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.0346959, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.0486457, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.0634227, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.0774412, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.091401, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.1053827, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.1210723, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.1347034, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.1483984, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.1620736, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.1755948, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.1896033, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.2056053, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.2200544, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.2338865, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.2480981, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.262676, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.279464, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.2943013, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.3082829, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.322885, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.336362, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.3499272, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.363618, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.3774302, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.3910384, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.4049225, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.4193552, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.4341972, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.450303, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.4644334, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.4786916, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.4923325, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.5073574, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.5211337, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.5387316, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.552771, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.5665245, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.5799558, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.5937994, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.607559, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.621603, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.6353326, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.6501384, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.6638412, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.6773784, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.6913662, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.7052062, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.718718, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.7323349, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.7462776, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.760034, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.7734253, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.7909868, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.8052075, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.818991, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.8325448, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.846103, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.8610826, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.8750463, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.8891, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.9029872, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.9162548, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.929966, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.9436038, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.9573789, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.9710343, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.9848707, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644534.9989448, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.01298, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.0269034, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.0425487, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.0562642, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.0716906, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.0876725, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.1016405, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.115199, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.1292078, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.1433218, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.1571326, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.1708713, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.1844244, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.198142, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.2115858, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.225311, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.2405512, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.2561681, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.2700284, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.2860487, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.301031, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.314796, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.3286257, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.3425574, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.3563483, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.3699327, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.3838649, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.3976507, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.4115522, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.4265563, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.4406974, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.458435, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.4733138, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.4873915, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.5019832, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.5166962, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.5327137, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.5464954, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.560712, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.5754013, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.589442, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.6048584, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.6192496, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.6369069, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.650884, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.6644077, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.6784081, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.6924515, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.7074394, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.7212672, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.7349918, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.7493935, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.7639253, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.7782094, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.7937658, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.8077698, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.8213296, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.8352585, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.8489587, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.8627465, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.876784, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.8909287, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.9053278, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.9190502, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.9328022, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.946577, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.9601822, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.9740298, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644535.9882085, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.0019991, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.0168524, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.0330157, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.0472014, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.0619998, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.0778196, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.0918524, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.105221, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.118991, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.1338243, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.147459, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.161592, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.1751382, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.1888423, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.2024946, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.2170067, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.230809, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.244245, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.2581923, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.273375, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.287897, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.3024983, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.3163996, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.3301082, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.3438814, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.357519, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.3710284, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.3848007, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.398646, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.4127567, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.4286363, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.4425292, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.4570725, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.4710784, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.4846652, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.4983206, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.5127401, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.5279016, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.5429912, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.5576227, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.5716171, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.5858755, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.5996468, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.613408, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.6275387, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.64498, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.6595154, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.6765223, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.690734, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.7044036, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.7183657, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.732446, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.7459607, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.760202, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.7751877, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.7903204, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.8051262, "case": "KA1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.8204594, "case": "KA2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.8342113, "case": "KB1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.8479166, "case": "KB2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.86202, "case": "KC1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.8771398, "case": "KC2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.8915594, "case": "KG1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.90669, "case": "KG2-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644536.9205816, "case": "KS1-staple", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797644745.0335588, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": ""}
+{"t": 1797645977.8674264, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646000.7074528, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646007.7421393, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646033.2113688, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646039.5290802, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646042.6655161, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646055.4873974, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646085.6213458, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646102.9881105, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646106.6383018, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646113.3391042, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646142.500785, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646162.5794036, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646165.719605, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646171.9602082, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646188.390756, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646204.5100162, "case": "KG3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646223.226172, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646226.3494818, "case": "KA3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646236.0891998, "case": "KG0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646792.4210234, "case": "KL1", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646797.2335515, "case": "KL2", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 34336)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646802.68023, "case": "KL3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49274)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646810.5204785, "case": "KL0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646816.5266476, "case": "KL1", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646821.8742206, "case": "KL3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58474)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646832.5723324, "case": "KL2", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52830)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646841.4031236, "case": "KL0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646845.1007876, "case": "KL0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646851.7176933, "case": "KL2", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 47190)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646856.9738972, "case": "KL1", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646865.0078254, "case": "KL3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52122)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646875.4242995, "case": "KL0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646890.0604334, "case": "KL2", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 45340)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646894.946993, "case": "KL1", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646899.180285, "case": "KL3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54480)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646907.1414964, "case": "KL3", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646912.0685833, "case": "KL2", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50260)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50428)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+  File "/home/kali/revtest/responder.py", line 32, in _send
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+{"t": 1797646922.0638738, "case": "KL1", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646927.0123568, "case": "KL0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646936.5265856, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646936.5376883, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646936.5646698, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646936.5739827, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646936.8227308, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646936.8283563, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646948.980914, "case": "O13", "method": "POST", "client": "127.0.0.1", "fault": "stale", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646967.9126956, "case": "O15", "method": "POST", "client": "127.0.0.1", "fault": "wrongserial", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646970.9641652, "case": "O10", "method": "POST", "client": "127.0.0.1", "fault": "http500", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646974.049049, "case": "O11", "method": "POST", "client": "127.0.0.1", "fault": "trylater", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646977.0740824, "case": "O12", "method": "POST", "client": "127.0.0.1", "fault": "garbage", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797646980.1388767, "case": "O14", "method": "POST", "client": "127.0.0.1", "fault": "wrongsigner", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 48224)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/revtest/venv/lib/python3.12/site-packages/cryptography/x509/ocsp.py", line 360, in sign
+    return ocsp.create_ocsp_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Certificate public key and provided private key do not match
+----------------------------------------
+{"t": 1797646983.3014786, "case": "O16", "method": "POST", "client": "127.0.0.1", "fault": "future", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647002.5631535, "case": "O16", "method": "POST", "client": "127.0.0.1", "fault": "future", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647005.7933655, "case": "O11", "method": "POST", "client": "127.0.0.1", "fault": "trylater", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647011.98185, "case": "O15", "method": "POST", "client": "127.0.0.1", "fault": "wrongserial", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647018.0772564, "case": "O10", "method": "POST", "client": "127.0.0.1", "fault": "http500", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647021.2497668, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647021.273071, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647021.3095465, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647021.3155544, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647021.5361562, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647021.543013, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647030.5285645, "case": "O13", "method": "POST", "client": "127.0.0.1", "fault": "stale", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647036.6280425, "case": "O12", "method": "POST", "client": "127.0.0.1", "fault": "garbage", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647042.969449, "case": "O14", "method": "POST", "client": "127.0.0.1", "fault": "wrongsigner", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 34530)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/revtest/venv/lib/python3.12/site-packages/cryptography/x509/ocsp.py", line 360, in sign
+    return ocsp.create_ocsp_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Certificate public key and provided private key do not match
+----------------------------------------
+{"t": 1797647052.6668553, "case": "O15", "method": "POST", "client": "127.0.0.1", "fault": "wrongserial", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647063.1553075, "case": "O14", "method": "POST", "client": "127.0.0.1", "fault": "wrongsigner", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 43370)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/home/kali/revtest/responder.py", line 80, in do_POST
+    self._serve()
+  File "/home/kali/revtest/responder.py", line 74, in _serve
+    self._send(200, builder.sign(signer, hashes.SHA256()).public_bytes(DER))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/revtest/venv/lib/python3.12/site-packages/cryptography/x509/ocsp.py", line 360, in sign
+    return ocsp.create_ocsp_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Certificate public key and provided private key do not match
+----------------------------------------
+{"t": 1797647072.69382, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647072.717362, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647072.7285264, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647072.7317765, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647072.935596, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647072.9414618, "case": "O03", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647075.9330425, "case": "O12", "method": "POST", "client": "127.0.0.1", "fault": "garbage", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647079.0239303, "case": "O10", "method": "POST", "client": "127.0.0.1", "fault": "http500", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647615.160505, "case": "O13", "method": "POST", "client": "127.0.0.1", "fault": "stale", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647628.9509492, "case": "O11", "method": "POST", "client": "127.0.0.1", "fault": "trylater", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647635.071033, "case": "O16", "method": "POST", "client": "127.0.0.1", "fault": "future", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647702.0142233, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "none", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}
+{"t": 1797647707.8247452, "case": "KA0", "method": "POST", "client": "127.0.0.1", "fault": "http500", "ua": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"}

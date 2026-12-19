@@ -1,0 +1,6 @@
+chrome,159.0.8154.112,c1,healthy_responder,1797647654.093279,loaded,,0.31,24.2
+chrome,159.0.8154.112,c1,broken_same_session,1797647656.399596,loaded,,0.07,0.0
+chrome,159.0.8154.112,c1,broken_new_session,1797647657.5753367,loaded,,0.41,8.3
+firefox,162.0.1,c2,healthy_responder,1797647701.966688,exception,Message:  Stacktrace: RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8 WebDriverError@chrome://remote,0.24,
+firefox,162.0.1,c2,broken_same_session,1797647704.2084048,exception,Message:  Stacktrace: RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8 WebDriverError@chrome://remote,0.11,
+firefox,162.0.1,c2,broken_new_session,1797647707.7887955,loaded,,0.24,38
